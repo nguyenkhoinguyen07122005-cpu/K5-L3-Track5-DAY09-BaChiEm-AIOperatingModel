@@ -90,7 +90,7 @@
 - **Ba nghĩa vụ ưu tiên và hạn:**
   1. Minh bạch cho chatbot A06 (`EU-T50-1`, `EU-T50-2`, `VN-MB`): xong trong 12/2026 và trước khi phục vụ khách ở Ba Lan. Các nghĩa vụ này đã áp dụng, không được chờ mốc 2/12/2027. Owner: Trưởng phòng Chăm sóc khách hàng.
   2. Quản trị dữ liệu cho DriverFast A10 (`EU-DG`): xong trong 11/2027, trước mốc 2/12/2027 của Phụ lục III. Làm trước vì kiểm định Ngày 7 cho tỷ số tỷ lệ duyệt 0,66 theo vùng và 0,77 ở nhóm 50+, dưới ngưỡng 0,8. Owner: Trưởng phòng Tuyển dụng tài xế.
-  3. Giao người có năng lực và thẩm quyền giám sát A05, A08, A10 (`EU-D-HO`): xong trong 11/2027, trước mốc 2/12/2027. Owner: Trưởng phòng Quản lý rủi ro, Trưởng phòng Vận hành tài xế và Trưởng phòng Tuyển dụng tài xế, mỗi người một hệ thống theo thứ tự trên.
+  3. Giao người có năng lực và thẩm quyền giám sát A05, A08, A10 (`EU-D-HO`): xong trong 11/2027, trước mốc 2/12/2027. Owner: Trưởng phòng Vận hành tài xế cho A05 và A08, Trưởng phòng Tuyển dụng tài xế cho A10 (chủ A05 chuyển khỏi khối Rủi ro ở Ngày 9 để tuyến 2 không tự giám sát hệ thống của mình).
 - **Khung quản lý:** Dùng NIST AI RMF để tổ chức việc hằng ngày vì bốn chức năng khớp với việc nhóm đã có: Govern (Charter, người ký), Map (danh mục AI), Measure (kiểm định công bằng), Manage (quyết định dừng, xử lý khiếu nại). Dùng ISO/IEC 42001 để xây hệ thống quản lý AI có vai trò, hồ sơ và cải tiến định kỳ, có thể được chứng nhận khi đối tác EU cần bằng chứng. Cả hai là khung tự nguyện, không thay thế đánh giá sự phù hợp hay nghĩa vụ của hai luật.
 
 ## Bộ máy quản trị AI
