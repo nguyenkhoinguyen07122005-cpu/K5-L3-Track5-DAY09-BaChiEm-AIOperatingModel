@@ -17,6 +17,6 @@
 
 ## Cấm 3
 
-- Không được: Để AI tự động khóa tài khoản tài xế, giữ tiền cuốc hoặc từ chối hồ sơ ứng viên mà không có người có thẩm quyền xem xét; đồng thời không đưa dữ liệu cá nhân, hồ sơ ứng viên, thông tin tài xế hoặc dữ liệu nội bộ vào ChatMau, trình dịch và các công cụ AI bên ngoài chưa được CaseCo phê duyệt.
-- Vì sao: Quyết định tự động có thể gây thiệt hại trực tiếp đến quyền lợi và thu nhập của tài xế, ứng viên; còn việc đưa dữ liệu lên công cụ bên ngoài có thể làm lộ thông tin cá nhân và dữ liệu nội bộ.
-- Kiểm bằng cách: Bộ phận vận hành và tuyển dụng kiểm tra quy trình phê duyệt của từng quyết định; Phòng Rủi ro AI kiểm tra nhật ký quyết định và danh sách công cụ được phép sử dụng hằng tháng; DPO kiểm tra việc xử lý dữ liệu và các trường hợp vi phạm.
+- Không được: Để AI tự động khóa tài khoản tài xế, giữ tiền cuốc hoặc từ chối hồ sơ ứng viên mà không có người có thẩm quyền xem xét trước khi quyết định có hiệu lực.
+- Vì sao: Quyết định tự động có thể gây thiệt hại trực tiếp đến quyền lợi và thu nhập của tài xế, ứng viên; nếu mô hình sai mà không có người xem lại thì người bị ảnh hưởng không có cách nào khiếu nại kịp thời.
+- Kiểm bằng cách: Bộ phận vận hành và tuyển dụng kiểm tra quy trình phê duyệt của từng quyết định; Phòng Rủi ro AI kiểm tra nhật ký quyết định hằng tháng để đối chiếu mỗi lần khóa tài khoản, giữ tiền cuốc hay từ chối hồ sơ đều có người xem xét ghi tên.

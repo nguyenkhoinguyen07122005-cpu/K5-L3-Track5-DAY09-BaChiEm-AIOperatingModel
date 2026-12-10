@@ -17,6 +17,11 @@
 
 **`capstone/khung-ai/chinh-sach-ai.md`**: 9 mục, mỗi mục vài gạch đầu dòng; câu hỏi gợi ý trong `du-lieu/khung-chinh-sach-ai.md`. Mục 6 lấy **3 mục cấm Nguyên đã viết** ở `ngay-09/cam-su-dung.md` (ít nhất 3 gạch đầu dòng).
 
+Thêm mục cấm thứ 4 Nguyên tách ra từ Cấm 3 (đưa vào mục 6 chính sách AI, cùng ba ý):
+- Không được: Đưa dữ liệu cá nhân, hồ sơ ứng viên, thông tin tài xế hoặc dữ liệu nội bộ vào ChatMau, trình dịch và các công cụ AI bên ngoài chưa được CaseCo phê duyệt.
+- Vì sao: Đưa dữ liệu lên công cụ bên ngoài có thể làm lộ thông tin cá nhân và dữ liệu nội bộ.
+- Kiểm bằng cách: Phòng Rủi ro AI kiểm tra danh sách công cụ được phép sử dụng hằng tháng; DPO kiểm tra việc xử lý dữ liệu và các trường hợp vi phạm.
+
 ```powershell
 python scripts/kiem_so_dang_ky.py
 ```
