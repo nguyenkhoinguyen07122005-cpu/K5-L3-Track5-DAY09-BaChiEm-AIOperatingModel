@@ -2,7 +2,7 @@
 
 - **Tên nhóm** BaChiEm
 - **Lớp** L3
-- **Nhóm đọc chéo sổ đăng ký AI của chúng tôi**
+- **Nhóm đọc chéo sổ đăng ký AI của chúng tôi**: Nhóm onlyVSF
 
 ## Thành viên
 
