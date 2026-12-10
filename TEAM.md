@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @nguyenkhoinguyen07122005-cpu | | | Mạch 1: ba chu trình (`ba-tuyen.csv`, `cam-su-dung.md`, `hoi-dong.md`); mạch 4: Lab 9 phần B kiểm toán (`tra-loi.md`, `ket-qua/kt1–kt4`) |
+| 1 | @nguyenkhoinguyen07122005-cpu | Nguyễn Khôi Nguyên | 2A202603453 | Mạch 1: ba chu trình (`ba-tuyen.csv`, `cam-su-dung.md`, `hoi-dong.md`); mạch 4: Lab 9 phần B kiểm toán (`tra-loi.md`, `ket-qua/kt1–kt4`) |
 | 2 | @ngocsangnguyen | | | Mạch 2: Lab 9 phần A (`tiep-nhan.csv`, `danh-gia-tac-dong.md` cho BonusFit, `lab-9.md`) |
 | 3 | @daothithuphuong-1801 | | | Mạch 3: capstone (`so-dang-ky-ai.csv`, `chinh-sach-ai.md`, mục "Bộ máy quản trị AI" trong Charter) |
 
