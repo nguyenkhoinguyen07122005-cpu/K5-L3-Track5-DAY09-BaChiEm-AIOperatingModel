@@ -35,9 +35,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được: Mình nhận ra rằng quản trị AI không chỉ nằm ở việc có quy trình hay tổ chức các cuộc họp, mà quan trọng là phải có sự kiểm tra độc lập và phản biện thực chất. Một hệ thống chỉ được xem là kiểm soát tốt khi các rủi ro được phát hiện, xử lý và có bằng chứng rõ ràng; không thể chỉ dựa vào tỷ lệ phê duyệt hay số lượng hoạt động.
 
 ### @ngocsangnguyen
-
-- Việc đã làm: Hoàn thiện mạch 2 Lab 9 phần A với trợ lý AI hỗ trợ soạn và kiểm tra: tiếp nhận T1–T4 theo CM1–CM5 và R0–R3c; xác định người phê duyệt, bộ bằng chứng cần nộp, chủ sở hữu và lịch thẩm định lại; sinh sổ đăng ký Lab; lập đánh giá tác động BonusFit gồm 4 tác hại, 4 biện pháp và đề xuất chấp nhận có điều kiện; ghi căn cứ và nguồn đối chiếu trong `ngay-09/lab-9.md`.
+- Việc đã làm: Hoàn thiện mạch 2 Lab 9 phần A: tiếp nhận T1–T4 theo CM1–CM5 và R0–R3c; xác định người phê duyệt, bộ bằng chứng cần nộp, chủ sở hữu và lịch thẩm định lại; sinh sổ đăng ký Lab; lập đánh giá tác động BonusFit gồm 4 tác hại, 4 biện pháp và đề xuất chấp nhận có điều kiện; ghi căn cứ và nguồn đối chiếu trong `ngay-09/lab-9.md`.
 - Điều học được: Phân cấp nội bộ phải dựa vào quyết định và người chịu tác động, không chỉ loại dữ liệu: BonusFit ảnh hưởng thu nhập từng tài xế nên cần quy tắc R3b, còn đề xuất bị cấm phải dừng ngay ở R0. Tiếp nhận hồ sơ không đồng nghĩa được triển khai; DPIA bảo vệ dữ liệu không thay thế đánh giá tác động tới thu nhập, an toàn và quyền khiếu nại. Kiểm định phải độc lập, chủ hệ thống nghiệp vụ vẫn chịu trách nhiệm về rủi ro và không tự phê duyệt hệ thống cấp 2, cấp 3.
+
 
 ### @daothithuphuong-1801
 
