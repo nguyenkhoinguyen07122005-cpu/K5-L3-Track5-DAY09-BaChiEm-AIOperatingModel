@@ -31,8 +31,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenkhoinguyen07122005-cpu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Lập fork, phân công và hướng dẫn cho nhóm. Mạch 1: đặt 7 vai vào ba tuyến (Nhóm Kiểm định báo cáo cho CRO, không cho CTO; Kiểm toán nội bộ báo cáo Ủy ban Kiểm toán), viết 3 sử dụng bị cấm (biến thay thế giới tính, tuổi, vùng trong DriverFast; suy luận cảm xúc tài xế; khóa tài khoản, giữ tiền cuốc, từ chối hồ sơ tự động khi chưa có người xem xét), và đóng vai Ủy ban trả lại hồ sơ DriverFast v2 với 9 bằng chứng còn thiếu, người nộp và hạn. Mạch 4: chạy kt1–kt4 cho phần B kiểm toán (κ = 0.49, quá SLA một cửa 96.67%, 11 lần chấp nhận rủi ro sai thẩm quyền, sổ còn đúng 33.33%), đề xuất sửa câu chữ R3b và bắt 9 đoạn governance theatre trong báo cáo thường niên.
+- Điều học được: Mình nhận ra rằng quản trị AI không chỉ nằm ở việc có quy trình hay tổ chức các cuộc họp, mà quan trọng là phải có sự kiểm tra độc lập và phản biện thực chất. Một hệ thống chỉ được xem là kiểm soát tốt khi các rủi ro được phát hiện, xử lý và có bằng chứng rõ ràng; không thể chỉ dựa vào tỷ lệ phê duyệt hay số lượng hoạt động.
 
 ### @ngocsangnguyen
 
