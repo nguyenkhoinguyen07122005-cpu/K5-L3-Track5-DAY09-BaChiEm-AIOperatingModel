@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @daothithuphuong-1801
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Mạch 3 capstone. Chép danh mục AI và bảng xếp loại rủi ro Ngày 8 của nhóm sang, lập sổ đăng ký AI cho 10 hệ thống (CAP_1 1, CAP_2 6, CAP_3 3), chuyển 4 công cụ shadow AI A11–A14 sang `TAM_DUNG` theo mục cấm 4, và đổi chủ hệ thống Phát hiện gian lận từ khối Rủi ro sang Trưởng phòng Vận hành tài xế để tuyến 2 không tự giám sát hệ thống của mình. Viết bản phác thảo chính sách AI 9 mục (đưa 4 mục cấm vào mục 6, ghi kế hoạch kiểm định độc lập có hạn cho DriverFast, SafeScore, Phát hiện gian lận) và điền mục "Bộ máy quản trị AI" trong Charter.
+- Điều học được: Khi điền sổ đăng ký, mình thấy ba hệ thống cấp 3 đang chạy mà chưa từng được kiểm định độc lập, và Phát hiện gian lận còn tự giữ tiền cuốc trước khi có người xem lại, trái với chính sách nhóm vừa viết. Sổ đăng ký không chỉ là danh sách cho đủ thủ tục: điền đúng từng cột là cách nhanh nhất để lộ ra khoảng trống giữa chính sách trên giấy và cách hệ thống thật sự đang chạy.
